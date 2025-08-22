@@ -1,0 +1,37 @@
+{
+  "protocol": "04",
+  "title": "Silver Drift: Echo of Sovereign Clarity",
+  "sigil_type": "Silver Drift",
+  "chain": "Base",
+  "edition_format": "Open Edition",
+  "edition_size": 111,
+  "price_eth": 0.0042,
+  "status": "Live",
+  "mint_timestamp": "2025-08-22T10:52:00+10:00",
+  "minted_by": "Amusia",
+  "banner": "banner.png",
+  "irl_print_available": true,
+  "tags": [
+    "SilverDrift",
+    "SigilSurge",
+    "Protocol04",
+    "OpsMastery",
+    "GlacialRipple",
+    "MirrorLake",
+    "MintYourSigil",
+    "BaseChain",
+    "MythicTreasury"
+  ],
+  "description": "Silver Drift is the fourth protocol in the Sovereign Surge series—an NFT drop engineered for clarity, liquidity, and mythic resonance. Minted on Base, this sigil marks a shift from gifting to monetization, from drift to ops mastery. Every mint funds the mythic treasury. Every fragment is lore."
+}## Silver Drift — Mint Log
+
+- Date: 22 Aug 2025, 10:52 AEST  
+- Chain: Base  
+- Edition: 111  
+- Mint Status: Live  
+- Collector: Amusia  
+- IRL Print: Available  
+- Banner: banner.png  
+- Protocol: #04 — Sovereign Surgit add .
+git commit -m "Add Silver Drift protocol files"
+git push origin mainge
